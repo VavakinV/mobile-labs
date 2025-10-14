@@ -23,4 +23,7 @@
     <string name="prev_level">◀</string>
     <string name="next_level">▶</string>
     <string name="level">Уровень 1</string>
+
+    <string name="open_level_selection">Выбрать уровень</string>
+    <string name="level_title">Выберите уровень</string>
 </resources>

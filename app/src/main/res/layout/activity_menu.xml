@@ -54,6 +54,12 @@
             android:layout_height="wrap_content"
             android:text="@string/login" />
 
+        <Button
+            android:id="@+id/levelsButton"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:text="@string/open_level_selection"/>
+
     </LinearLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>
