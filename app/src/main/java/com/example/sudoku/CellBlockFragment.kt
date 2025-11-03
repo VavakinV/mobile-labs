@@ -108,6 +108,11 @@ class CellBlockFragment : Fragment() {
         return if (localRow in 0..2 && localCol in 0..2) cells[localRow][localCol] else null
     }
 
+    fun getCellValue(row: Int, col: Int): String {
+        val value = cells[row][col]?.text?.toString() ?: ""
+        return if (value.isEmpty()) "0" else value
+    }
+
     fun highlightCell(localRow: Int, localCol: Int, highlight: Boolean) {
         val tv = getCell(localRow, localCol) ?: return
         if (highlight) {

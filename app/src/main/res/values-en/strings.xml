@@ -6,7 +6,8 @@
     <string name="difficulty_hard">Difficulty: Hard</string>
 
     <string name="play">Play</string>
-    <string name="login">Login</string>
+    <string name="login">Log In</string>
+    <string name="signin">Sign In</string>
 
     <string name="username">Username</string>
     <string name="password">Password</string>

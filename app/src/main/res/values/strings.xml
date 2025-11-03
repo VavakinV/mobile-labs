@@ -6,6 +6,7 @@
 
     <string name="play">Играть</string>
     <string name="login">Вход</string>
+    <string name="signin">Зарегистрироваться</string>
 
     <string name="username">Логин</string>
     <string name="password">Пароль</string>
