@@ -8,6 +8,21 @@
     android:padding="12dp"
     tools:context=".LoginActivity">
 
+    <ImageButton
+        android:id="@+id/backToMenuButton"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/left_arrow"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/back_to_menu"
+        app:tint="@null"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="18dp"/>
+
     <LinearLayout
         android:id="@+id/headerLayout"
         android:layout_width="0dp"

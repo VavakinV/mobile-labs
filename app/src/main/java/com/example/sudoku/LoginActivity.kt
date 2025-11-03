@@ -1,10 +1,13 @@
 package com.example.sudoku
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageButton
 import android.widget.Toast
 import androidx.activity.ComponentActivity
+import com.example.sudoku.com.example.sudoku.MainMenuActivity
 
 class LoginActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -26,5 +29,14 @@ class LoginActivity : ComponentActivity() {
                 finish()
             }
         }
+
+        val backButton = findViewById<ImageButton>(R.id.backToMenuButton)
+        backButton.setOnClickListener {
+            val intent = Intent(this, MainMenuActivity::class.java)
+            intent.flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_NEW_TASK
+            startActivity(intent)
+            finish()
+        }
+
     }
 }

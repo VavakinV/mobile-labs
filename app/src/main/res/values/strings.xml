@@ -26,4 +26,12 @@
 
     <string name="open_level_selection">Выбрать уровень</string>
     <string name="level_title">Выберите уровень</string>
+
+    <string name="change_language">Выбрать язык</string>
+    <string name="stats">Статистика</string>
+
+    <string name="back_to_menu">Назад в меню</string>
+
+    <string name="cell_locked_toast">Ячейка заблокирована — нельзя поставить %1$s</string>
+
 </resources>

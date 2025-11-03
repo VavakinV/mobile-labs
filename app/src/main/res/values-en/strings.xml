@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku</string>
+    <string name="difficulty_easy">Difficulty: Easy</string>
+    <string name="difficulty_medium">Difficulty: Medium</string>
+    <string name="difficulty_hard">Difficulty: Hard</string>
+
+    <string name="play">Play</string>
+    <string name="login">Login</string>
+
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+
+    <string name="num1">1</string>
+    <string name="num2">2</string>
+    <string name="num3">3</string>
+    <string name="num4">4</string>
+    <string name="num5">5</string>
+    <string name="num6">6</string>
+    <string name="num7">7</string>
+    <string name="num8">8</string>
+    <string name="num9">9</string>
+
+    <string name="prev_level">◀</string>
+    <string name="next_level">▶</string>
+    <string name="level">Level 1</string>
+
+    <string name="open_level_selection">Choose Level</string>
+    <string name="level_title">Choose Level</string>
+
+    <string name="change_language">Change Language</string>
+    <string name="stats">Stats</string>
+    <string name="back_to_menu">Back to Menu</string>
+    <string name="cell_locked_toast">Cell locked - can\'t place %1$s</string>
+
+</resources>

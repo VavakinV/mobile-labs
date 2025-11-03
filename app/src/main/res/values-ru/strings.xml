@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="app_name">Судоку</string>
+    <string name="difficulty_easy">Сложность: Лёгкая</string>
+    <string name="difficulty_medium">Сложность: Средняя</string>
+    <string name="difficulty_hard">Сложность: Сложная</string>
+
+    <string name="play">Играть</string>
+    <string name="login">Вход</string>
+
+    <string name="username">Логин</string>
+    <string name="password">Пароль</string>
+
+    <string name="num1">1</string>
+    <string name="num2">2</string>
+    <string name="num3">3</string>
+    <string name="num4">4</string>
+    <string name="num5">5</string>
+    <string name="num6">6</string>
+    <string name="num7">7</string>
+    <string name="num8">8</string>
+    <string name="num9">9</string>
+
+    <string name="prev_level">◀</string>
+    <string name="next_level">▶</string>
+    <string name="level">Уровень 1</string>
+
+    <string name="open_level_selection">Выбрать уровень</string>
+    <string name="level_title">Выберите уровень</string>
+
+    <string name="change_language">Выбрать язык</string>
+    <string name="stats">Статистика</string>
+    <string name="back_to_menu">Назад в меню</string>
+    <string name="cell_locked_toast">Ячейка заблокирована — нельзя поставить %1$s</string>
+</resources>

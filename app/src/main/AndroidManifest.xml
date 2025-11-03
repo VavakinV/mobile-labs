@@ -20,6 +20,9 @@
         <activity android:name=".LoginActivity" />
         <activity android:name=".LevelSelectionActivity" />
         <activity
+            android:name=".LanguageActivity"
+            android:theme="@style/Theme.Sudoku" />
+        <activity
             android:name=".MainActivity"
             android:exported="true"
             android:theme="@style/Theme.Sudoku">

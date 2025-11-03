@@ -7,6 +7,21 @@
     android:layout_height="match_parent"
     android:padding="12dp">
 
+    <ImageButton
+        android:id="@+id/backToMenuButton"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@drawable/left_arrow"
+        android:background="@android:color/transparent"
+        android:contentDescription="@string/back_to_menu"
+        app:tint="@null"
+        android:adjustViewBounds="true"
+        android:scaleType="fitCenter"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="18dp"/>
+
     <LinearLayout
         android:id="@+id/headerLayout"
         android:layout_width="0dp"
@@ -121,13 +136,87 @@
         android:id="@+id/sudokuBoard"
         android:layout_width="0dp"
         android:layout_height="0dp"
-        app:columnCount="9"
-        app:layout_constraintBottom_toTopOf="@+id/keyboardLayout"
-        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="8dp"
+        app:columnCount="3"
+        app:rowCount="3"
+        app:layout_constraintTop_toBottomOf="@id/headerLayout"
+        app:layout_constraintBottom_toTopOf="@id/keyboardLayout"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/headerLayout"
-        app:layout_constraintDimensionRatio="1:1"
-        app:rowCount="9">
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintDimensionRatio="1:1">
+
+        <!-- 9 фрагментов -->
+        <fragment
+            android:id="@+id/block00"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block01"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block02"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block10"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block11"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block12"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block20"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block21"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
+
+        <fragment
+            android:id="@+id/block22"
+            android:name="com.example.sudoku.CellBlockFragment"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_rowWeight="1"
+            app:layout_columnWeight="1" />
     </androidx.gridlayout.widget.GridLayout>
 
     <LinearLayout
