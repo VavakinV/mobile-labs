@@ -9,7 +9,7 @@ import android.widget.Toast
 import androidx.activity.ComponentActivity
 import com.example.sudoku.db.DatabaseAdapter
 
-class LoginActivity : ComponentActivity() {
+class LoginActivity : BaseActivity() {
 
     private lateinit var dbAdapter: DatabaseAdapter
 
@@ -72,7 +72,6 @@ class LoginActivity : ComponentActivity() {
             }
         }
 
-        // === ВОЗВРАТ В МЕНЮ ===
         backButton.setOnClickListener {
             val intent = Intent(this, MainMenuActivity::class.java)
             intent.flags = Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_NEW_TASK

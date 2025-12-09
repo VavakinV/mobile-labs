@@ -9,7 +9,7 @@ import androidx.activity.ComponentActivity
 import com.example.sudoku.db.DatabaseAdapter
 import com.example.sudoku.db.Level
 
-class StatisticsActivity : ComponentActivity() {
+class StatisticsActivity : BaseActivity() {
 
     private lateinit var dbAdapter: DatabaseAdapter
     private var currentUserId: Long = -1L
@@ -24,7 +24,6 @@ class StatisticsActivity : ComponentActivity() {
 
         dbAdapter = DatabaseAdapter(this)
 
-        // Получаем userId из intent или prefs
         currentUserId = intent.getLongExtra("userId", -1L)
         if (currentUserId == -1L) {
             val prefs = getSharedPreferences("settings", MODE_PRIVATE)
@@ -44,15 +43,12 @@ class StatisticsActivity : ComponentActivity() {
             return
         }
 
-        // Получаем все уровни
         val allLevels: List<Level> = dbAdapter.getAllLevels()
         totalLevelsText.text = "Всего уровней: ${allLevels.size}"
 
-        // Получаем список пройденных уровней
         val completedLevelIds = dbAdapter.getCompletedLevelsForUser(currentUserId)
         completedCountText.text = "Пройдено уровней: ${completedLevelIds.size}"
 
-        // Преобразуем в список для ListView (номер + сложность)
         val completedLevels: List<String> = allLevels.filter { completedLevelIds.contains(it.id.toInt()) }
             .map { "Уровень ${it.number} (${it.difficulty})" }
 

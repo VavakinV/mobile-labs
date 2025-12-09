@@ -88,10 +88,8 @@ class CellBlockFragment : Fragment() {
     fun setCellLocked(localRow: Int, localCol: Int, lock: Boolean) {
         if (localRow !in 0..2 || localCol !in 0..2) return
         locked[localRow][localCol] = lock
-        // визуально отличаем
         val tv = cells[localRow][localCol] ?: return
         if (lock) {
-            // заданная (locked) ячейка фон
             tv.setBackgroundResource(R.drawable.cell_given)
             tv.setTextColor(Color.DKGRAY)
         } else {
@@ -118,7 +116,6 @@ class CellBlockFragment : Fragment() {
         if (highlight) {
             tv.setBackgroundResource(R.drawable.cell_selected)
         } else {
-            // возвращаем фон в зависимости от locked
             if (isCellLocked(localRow, localCol)) tv.setBackgroundResource(R.drawable.cell_given)
             else tv.setBackgroundResource(R.drawable.cell_border)
         }

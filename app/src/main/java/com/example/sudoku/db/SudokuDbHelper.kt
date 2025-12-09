@@ -6,7 +6,7 @@ import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 
 private const val DB_NAME = "sudoku.db"
-private const val DB_VERSION = 5  // увеличиваем версию
+private const val DB_VERSION = 6
 
 class SudokuDbHelper(context: Context) :
     SQLiteOpenHelper(context.applicationContext, DB_NAME, null, DB_VERSION) {
@@ -17,7 +17,6 @@ class SudokuDbHelper(context: Context) :
     }
 
     override fun onCreate(db: SQLiteDatabase) {
-        // levels с новым полем solution_field
         db.execSQL(
             """
             CREATE TABLE levels (
@@ -30,7 +29,6 @@ class SudokuDbHelper(context: Context) :
             """.trimIndent()
         )
 
-        // users
         db.execSQL(
             """
             CREATE TABLE users (
@@ -43,7 +41,6 @@ class SudokuDbHelper(context: Context) :
             """.trimIndent()
         )
 
-        // progress
         db.execSQL(
             """
             CREATE TABLE user_progress (
@@ -58,9 +55,7 @@ class SudokuDbHelper(context: Context) :
             """.trimIndent()
         )
 
-        // Примерные уровни: добавляем solution_field
         val sampleLevels = listOf(
-            // Triple(number, difficulty, start_field) -> теперь используем Quad(number,diff,start,solution)
             listOf(
                 1 to "easy" to "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
                 2 to "easy" to "200080300060070084030500209000105408000000000402706000301007040720040060004010003",
@@ -78,7 +73,7 @@ class SudokuDbHelper(context: Context) :
                 Quad(2, "easy",
                     "200080300060070084030500209000105408000000000402706000301007040720040060004010003",
                     "245981376169273584837564219976125438518439627432786951391857642724694165684312793"),
-                Quad(3, "medium",
+                Quad(3, "easy",
                     "000260701680070090190004500820100040004602900050003028009300074040050036703018000",
                     "435269781682571493197834562826195347374682915951743628519326874248957136763418259")
             )

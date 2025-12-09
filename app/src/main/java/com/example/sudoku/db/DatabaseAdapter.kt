@@ -61,11 +61,16 @@ class DatabaseAdapter(context: Context) {
 
     fun getLevelByNumber(number: Int): Level? {
         val db = dbHelper.readableDatabase
-        val c = db.query("levels", arrayOf("id","number","difficulty","start_field"),
-            "number = ?", arrayOf(number.toString()), null, null, null)
+        val cols = arrayOf("id", "number", "difficulty", "start_field", "solution_field")
+        val c = db.query("levels", cols, "number = ?", arrayOf(number.toString()), null, null, null)
         c.use {
             if (it.moveToFirst()) {
-                return Level(it.getLong(0), it.getInt(1), it.getString(2), it.getString(3), it.getString(4) )
+                val id = it.getLong(0)
+                val num = it.getInt(1)
+                val diff = it.getString(2) ?: ""
+                val start = it.getString(3) ?: ""
+                val solution = it.getString(4) ?: ""
+                return Level(id, num, diff, start, solution)
             }
         }
         return null
@@ -74,10 +79,16 @@ class DatabaseAdapter(context: Context) {
     fun getAllLevels(): List<Level> {
         val out = mutableListOf<Level>()
         val db = dbHelper.readableDatabase
-        val c = db.query("levels", arrayOf("id","number","difficulty","start_field","solution_field"), null, null, null, null, "number ASC")
+        val cols = arrayOf("id", "number", "difficulty", "start_field", "solution_field")
+        val c = db.query("levels", cols, null, null, null, null, "number ASC")
         c.use {
             while (it.moveToNext()) {
-                out.add(Level(it.getLong(0), it.getInt(1), it.getString(2), it.getString(3), it.getString(4)))
+                val id = it.getLong(0)
+                val num = it.getInt(1)
+                val diff = it.getString(2) ?: ""
+                val start = it.getString(3) ?: ""
+                val solution = it.getString(4) ?: ""
+                out.add(Level(id, num, diff, start, solution))
             }
         }
         return out

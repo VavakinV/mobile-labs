@@ -10,7 +10,7 @@ import androidx.activity.ComponentActivity
 import com.example.sudoku.db.DatabaseAdapter
 import java.util.Locale
 
-class MainMenuActivity : ComponentActivity() {
+class MainMenuActivity : BaseActivity() {
 
     private lateinit var dbAdapter: DatabaseAdapter
     private var currentUserId: Long = -1L

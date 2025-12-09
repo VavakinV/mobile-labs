@@ -10,7 +10,7 @@ import androidx.activity.ComponentActivity
 import com.example.sudoku.MainMenuActivity
 import java.util.*
 
-class LanguageActivity : ComponentActivity() {
+class LanguageActivity : BaseActivity() {
 
     private val langs = listOf("Русский" to "ru", "English" to "en")
 
